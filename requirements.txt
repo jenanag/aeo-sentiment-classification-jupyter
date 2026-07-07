@@ -1,0 +1,7 @@
+black[jupyter]
+ipykernel
+jupyter
+numpy
+pandas
+scikit-learn
+sentence-transformers
